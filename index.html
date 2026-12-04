@@ -101,7 +101,8 @@ h3 .tag,summary .tag{white-space:normal}
 .pomo.brk .pm-mini{background:var(--ok)}.pomo.brk #pmRing{stroke:#fff}
 body{padding-bottom:80px}
 
-.paso{list-style:none;margin:12px 0!important;border:1px solid var(--line);border-left:4px solid var(--blue);border-radius:10px;padding:10px 14px;background:var(--bg)}.paso h5{margin:0 0 6px;font-family:inherit;font-weight:800;font-size:16px}.paso .ln{display:grid;grid-template-columns:96px minmax(0,1fr);gap:8px;align-items:center;padding:4px 0;line-height:1.9}.paso .ln+.ln{border-top:1px dashed var(--line)}.paso .lbl{font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:.04em;color:var(--mut)}.paso .ln.f>div:last-child{font-weight:600}.paso .ln.d>div:last-child{color:var(--blue)}ol.steps.st{padding-left:0}.paso.txt{border-left-color:var(--line);background:var(--bg2)}@media(max-width:560px){.paso .ln{grid-template-columns:1fr;gap:0}}
+.paso{list-style:none;margin:12px 0!important;border:1px solid var(--line);border-left:4px solid var(--blue);border-radius:10px;padding:10px 14px;background:var(--bg)}.paso h5{margin:0 0 6px;font-family:inherit;font-weight:800;font-size:16px}.paso .ln{display:grid;grid-template-columns:96px minmax(0,1fr);gap:8px;align-items:center;padding:4px 0;line-height:1.9}.paso .ln+.ln{border-top:1px dashed var(--line)}.paso .lbl,.plan .lbl{font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:.04em;color:var(--mut)}.paso .ln.f>div:last-child{font-weight:600}.paso .ln.d>div:last-child{color:var(--blue)}ol.steps.st{padding-left:0}.paso.txt{border-left-color:var(--line);background:var(--bg2)}@media(max-width:560px){.paso .ln{grid-template-columns:1fr;gap:0}}
+.plan{border:2px solid var(--ink);border-radius:12px;padding:12px 16px;margin:4px 0 14px;line-height:1.7}.plan .lbl,.paso .ex .lbl{display:block;margin-bottom:2px}.paso .ex{margin-top:6px;padding:8px 12px;border-radius:8px;background:var(--bg2);line-height:1.8;font-size:15.5px}.paso.txt .ex{background:var(--bg)}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
@@ -1739,7 +1740,7 @@ window.BSOL = {
  ["Total, U y calor","R<sub>tot</sub> = R<sub>A</sub> + R<sub>BC</sub> + R<sub>D</sub> ; U = <span class=fr><span>1</span><span>A·R<sub>tot</sub></span></span> ; q = <span class=fr><span>ΔT</span><span>R<sub>tot</sub></span></span>",null,"R<sub>tot</sub> = <b>9,39×10⁻⁴ K/W</b> ; U = <b>1065 W/(m²K)</b> ; q = <span class=fr><span>30</span><span>9,39×10⁻⁴</span></span> = <b>32 kW</b>"],
  ["Camino que da el resultado del boletín (1 m² para B y para C)","mismas fórmulas",null,"R<sub>B</sub> = 6,0×10⁻⁴ ; R<sub>C</sub> = 7,5×10⁻⁴ → R<sub>BC</sub> = 3,33×10⁻⁴ → R = 6,05×10⁻⁴ K/W ; U = 1652 W/(m²K) ; q = 49,5 kW"]],
 "II-1-4":[
- "<b>Datos de tablas:</b> acero <span class=fr><span>18</span><span>8</span></span> (Tabla A): k = 16,3 W/(m·K); fibra de vidrio poco soplado (Tabla C): k<sub>ais</sub> = 0,043 W/(m·K). <b>Peor caso:</b> horno a 250 ºC y cocina a 35 ºC. El área es la misma en todo y se va.",
+ "<b>Datos de tablas:</b> acero 18/8 (Tabla A): k = 16,3 W/(m·K); fibra de vidrio poco soplado (Tabla C): k<sub>ais</sub> = 0,043 W/(m·K). <b>Peor caso:</b> horno a 250 ºC y cocina a 35 ºC. El área es la misma en todo y se va.",
  ["El mismo q″ atraviesa la pared y la convección exterior","q″ = <span class=fr><span>T∞,1 − T<sub>s</sub></span><span><span class=fr><span>1</span><span>h</span></span> + <span class=fr><span>2L<sub>acero</sub></span><span>k</span></span> + <span class=fr><span>L<sub>ais</sub></span><span>k<sub>ais</sub></span></span></span></span> = <span class=fr><span>T<sub>s</sub> − T∞,2</span><span><span class=fr><span>1</span><span>h</span></span></span></span>","L<sub>ais</sub> = k<sub>ais</sub>·[<span class=fr><span>T∞,1 − T<sub>s</sub></span><span>h(T<sub>s</sub> − T∞,2)</span></span> − <span class=fr><span>1</span><span>h</span></span> − <span class=fr><span>2L<sub>acero</sub></span><span>k</span></span>]","—"],
  ["Sustituyo (T<sub>s</sub> = 60 ºC, h = 10)","L<sub>ais</sub> = k<sub>ais</sub>·[<span class=fr><span>T∞,1 − T<sub>s</sub></span><span>h(T<sub>s</sub> − T∞,2)</span></span> − <span class=fr><span>1</span><span>h</span></span> − <span class=fr><span>2L<sub>acero</sub></span><span>k</span></span>]",null,"L<sub>ais</sub> = 0,043·[(<span class=fr><span>190</span><span>25</span></span>)·0,1 − 0,1 − <span class=fr><span>0,01</span><span>16,3</span></span>] = 0,043·0,659 = <b>0,0283 m</b>"]],
 "II-1-5":[
@@ -1893,13 +1894,397 @@ window.BSOL = {
  ["b) Presión que da la bomba (entrada → salida, misma cota)","<span class=fr><span>p<sub>e</sub></span><span>γ</span></span> + <span class=fr><span>v<sub>s</sub>²</span><span>2g</span></span> + h<sub>B</sub> = <span class=fr><span>p<sub>s</sub></span><span>γ</span></span> + <span class=fr><span>v<sub>d</sub>²</span><span>2g</span></span>","Δp = p<sub>s</sub> − p<sub>e</sub> = γ[h<sub>B</sub> − <span class=fr><span>v<sub>d</sub>² − v<sub>s</sub>²</span><span>2g</span></span>]","Δp = 7,74·(22,4 − 0,21) = <b>172 kPa</b>"]],
 "III-2-8":[
  ["a) Caudal que pide el pistón","V̇ = A<sub>pistón</sub>·v<sub>pistón</sub>",null,"V̇ = π·0,0635²·0,030 = <b>3,80×10⁻⁴ m³/s</b>"],
- ["Velocidad en <span class=fr><span>3</span><span>8″</span></span> cal. 40 (D = 12,5 mm, A = 1,236×10⁻⁴ m²)","v = <span class=fr><span>V̇</span><span>A</span></span>",null,"v = 3,07 m/s ; <span class=fr><span>v²</span><span>2g</span></span> = 0,482 m ; γ = 0,90·9,81 = 8,83 kN/m³"],
+ ["Velocidad en 3/8″ cal. 40 (D = 12,5 mm, A = 1,236×10⁻⁴ m²)","v = <span class=fr><span>V̇</span><span>A</span></span>",null,"v = 3,07 m/s ; <span class=fr><span>v²</span><span>2g</span></span> = 0,482 m ; γ = 0,90·9,81 = 8,83 kN/m³"],
  ["Régimen","Re = <span class=fr><span>vD</span><span>ν</span></span> ; laminar: f = <span class=fr><span>64</span><span>Re</span></span>",null,"Re = <span class=fr><span>3,07·0,0125</span><span>2×10⁻⁵</span></span> = 1922 &lt; 2000 → <b>laminar</b> → f = <span class=fr><span>64</span><span>1922</span></span> = 0,033 ; para codos f<sub>T</sub> = 0,027"],
  ["Pérdidas","h<sub>μ</sub> = <span class=fr><span>f(<span class=fr><span>L</span><span>D</span></span>)v²</span><span>2g</span></span> + <span class=fr><span>ΣK·v²</span><span>2g</span></span> + <span class=fr><span>f<sub>T</sub>Σ(<span class=fr><span>L<sub>e</sub></span><span>D</span></span>)v²</span><span>2g</span></span>",null,"succión: 0,033·(<span class=fr><span>2,5</span><span>0,0125</span></span>)·0,482 = 3,17 + 0,48 + 0,26 → h<sub>μ,s</sub> ≈ 3,94 m ; descarga: 7,60 + 0,52 + 0,43 → h<sub>μ,d</sub> ≈ 8,63 m"],
  ["b) Presión a la entrada de la bomba (1,5 m sobre el nivel)","0 = <span class=fr><span>p<sub>e</sub></span><span>γ</span></span> + z<sub>e</sub> + <span class=fr><span>v²</span><span>2g</span></span> + h<sub>μ,s</sub>","p<sub>e</sub> = −γ(z<sub>e</sub> + <span class=fr><span>v²</span><span>2g</span></span> + h<sub>μ,s</sub>)","p<sub>e</sub> = −8,83·(1,5 + 0,482 + 3,94) = <b>−52,3 kPa</b>"],
  ["Presión a la salida (pistón 3 m más alto, p<sub>pistón</sub> = 39×10⁵ Pa)","<span class=fr><span>p<sub>s</sub></span><span>γ</span></span> + <span class=fr><span>v²</span><span>2g</span></span> − h<sub>μ,d</sub> = <span class=fr><span>p<sub>pistón</sub></span><span>γ</span></span> + Δz","p<sub>s</sub> = p<sub>pistón</sub> + γ(Δz − <span class=fr><span>v²</span><span>2g</span></span> + h<sub>μ,d</sub>)","p<sub>s</sub> = 39×10⁵ + 8830·(3 − 0,482 + 8,63) = <b>4,00×10⁶ Pa</b>"],
  ["c) Potencia (misma sección a la entrada y salida)","Ẇ<sub>cons</sub> = <span class=fr><span>V̇(p<sub>s</sub> − p<sub>e</sub>)</span><span>η</span></span>",null,"Ẇ<sub>cons</sub> = <span class=fr><span>3,8×10⁻⁴·(4,00×10⁶ + 52 300)</span><span>0,8</span></span> = <b>1,9 kW</b>"]]
 };
+</script>
+<script>/* Explicaciones ampliadas: plan del problema + "por qué" de cada paso (alineado con SOL; null = sin explicación extra). */
+window.EXP = window.EXP || {};
+Object.assign(window.EXP, {
+/* ============ EXAMEN 2025/26 · P1 bombeo ============ */
+"ex-e2025-0":{plan:"Piden tres cosas encadenadas: (a) las pérdidas h<sub>μ</sub>, (b) la cabeza de la bomba h<sub>B</sub> y (c) la presión p₂. El orden lógico es: <b>datos de tablas → velocidad → Re y f (Moody) → pérdidas lineales + locales → h<sub>B</sub> con el rendimiento → ecuación de la energía entre las dos superficies para sacar p₂</b>. Es el esquema típico de P1: si dominas este problema, dominas el 75 % de los P1 de examen.",
+s:[
+ "Antes de calcular nada, apunta todos los datos que salen de tablas: <b>agua a 15 ºC</b> en la Tabla A (γ, ρ, μ), <b>8″ calibre 40</b> en la Tabla F1 (D interior y área de flujo, no el diámetro nominal) y <b>acero comercial</b> en la Tabla K (rugosidad ε). Pasa el caudal a m³/s: 140 L/s ÷ 1000 = 0,14 m³/s.",
+ "La continuidad dice que el caudal es área por velocidad. Como conocemos V̇ y A (de la tabla), despejamos v. Calculamos ya la <b>carga de velocidad <span class=fr><span>v²</span><span>2g</span></span></b> porque aparece en TODAS las pérdidas (lineal, entrada, válvulas, codos y salida): así solo la multiplicamos. 4,34² = 18,84 → <span class=fr><span>18,84</span><span>19,62</span></span> = 0,96 m.",
+ "Reynolds dice si el flujo es laminar (Re &lt; 2000) o turbulento (Re &gt; 4000). Aquí sale 7,65×10⁵: turbulento, así que f sale del <b>diagrama de Moody</b> con dos entradas: Re (eje horizontal) y ε<sub>r</sub> = <span class=fr><span>ε</span><span>D</span></span> (curva). Siguiendo esa misma curva hacia la derecha, donde se vuelve horizontal, se lee <b>f<sub>T</sub></b> (turbulencia completa), que es el que se usa en válvulas y codos.",
+ "La ecuación de Darcy da la pérdida por rozamiento a lo largo de la tubería: crece con la longitud L, con f y con v², y baja con el diámetro. <span class=fr><span>L</span><span>D</span></span> = <span class=fr><span>235</span><span>0,2027</span></span> = 1159,4 → 0,015·1159,4 = 17,39 → 17,39·0,96 = 16,69 m. Es la pérdida más grande del problema.",
+ "Cada accesorio tiene su K. La <b>entrada de borde cuadrado</b> tiene K = 0,5 y la <b>salida a un depósito</b> K = 1,0 (se pierde toda la energía cinética). Las válvulas y codos se dan como <span class=fr><span>L<sub>e</sub></span><span>D</span></span> en la Tabla L8 (compuerta ½ abierta: 160; verificación tipo bola: 150; codo estándar 90º: 30) y se convierten en K multiplicando por f<sub>T</sub>. Hay 2 codos, por eso el 2·.",
+ "La pérdida total es simplemente la suma de todas: lineal + todas las locales. Repasa que no se te olvida ningún accesorio del enunciado (entrada, 2 codos, 2 válvulas, salida).",
+ "Aquí el truco es que el enunciado da la <b>potencia que consume</b> la bomba (25 kW eléctricos) y su rendimiento. La potencia que llega al agua es Ẇ<sub>sum</sub> = η·Ẇ<sub>cons</sub> = 0,80·25 000 = 20 000 W. Como Ẇ<sub>sum</sub> = γV̇h<sub>B</sub>, despejamos h<sub>B</sub> = <span class=fr><span>20 000</span><span>9810·0,14</span></span> = <span class=fr><span>20 000</span><span>1373,4</span></span> = 14,56 m. Ojo: γ en N/m³ (9810), no en kN/m³, para que salga en metros.",
+ "Ecuación de la energía entre la superficie del tanque 1 y la del tanque 2. En las superficies libres de depósitos grandes v ≈ 0, así que desaparecen los <span class=fr><span>v²</span><span>2g</span></span>. Lo que entra a la izquierda (presión, altura y bomba) menos lo que se pierde es igual a lo que hay a la derecha. Tomando el nivel 2 como referencia, z₁ − z₂ = 44 m. Multiplicando todo por γ se despeja p₂: 44 + 14,56 − 23,11 = 35,45 m → 9,81·35,45 = 347,8 kPa → +2 kPa = 350 kPa."]},
+/* ============ EXAMEN 2025/26 · P2 disipador ============ */
+"ex-e2025-1":{plan:"Es el problema estrella de P2: una placa con disipador de aletas. Se resuelve con un <b>circuito térmico</b>: el calor sale de la placa caliente (50 ºC), atraviesa la placa, la base del disipador y luego se reparte entre dos caminos en paralelo (las 40 aletas y el hueco entre aletas) hasta el aire (25 ºC). Orden: <b>L<sub>c</sub> y A<sub>p</sub> → η del gráfico → R de una aleta → R de las 40 → R de la base y del hueco → R del disipador → q máximo → comparación sin disipador</b>.",
+s:[null,
+ "Las aletas rectangulares también pierden calor por la punta. Para no tener que calcularlo aparte, se alarga la aleta media espesor: <b>L<sub>c</sub> = L + <span class=fr><span>t</span><span>2</span></span></b> y se trata la punta como aislada. A<sub>p</sub> = L<sub>c</sub>·t es el área del perfil (la \"sección lateral\" de la aleta) y es lo que pide el gráfico.",
+ "El Gráfico I.1 de tus tablas da el rendimiento con la abscisa L<sub>c</sub><sup>3/2</sup>(<span class=fr><span>h</span><span>kA<sub>p</sub></span></span>)<sup>1/2</sup>. Cuentas: L<sub>c</sub><sup>3/2</sup> = 0,021<sup>1,5</sup> = 0,00304; <span class=fr><span>h</span><span>kA<sub>p</sub></span></span> = <span class=fr><span>24</span><span>206·4,2×10⁻⁵</span></span> = <span class=fr><span>24</span><span>0,00865</span></span> = 2774 → raíz = 52,7; abscisa = 0,00304·52,7 = 0,16. Con un valor tan pequeño la curva rectangular está casi en el 100 %: η ≈ 98 %. Una abscisa pequeña significa aleta corta, muy conductora y con h baja: casi toda la aleta está a la temperatura de la base.",
+ "El calor de una aleta es η veces el que daría si toda ella estuviera a la temperatura de la base. El área que cuenta son las dos caras grandes (2·w·L<sub>c</sub>) y los dos cantos laterales (2·t·L). Como q = <span class=fr><span>ΔT</span><span>R</span></span>, la resistencia de la aleta es la inversa de ηhA. 2·(0,18·0,021) = 0,00756; 2·(0,002·0,020) = 0,00008 → A = 0,00764 m².",
+ "Las 40 aletas trabajan con el mismo salto de temperatura (base → aire), así que están <b>en paralelo</b>: se suman las inversas. Al ser todas iguales, <span class=fr><span>1</span><span>R<sub>40</sub></span></span> = <span class=fr><span>40</span><span>R<sub>aleta</sub></span></span>, es decir, R<sub>40</sub> = <span class=fr><span>R<sub>aleta</sub></span><span>40</span></span>.",
+ "La base del disipador es una pared plana de conducción (espesor 0,5 mm) que cubre toda la placa: A = 0,12·0,18 = 0,0216 m². Sale una resistencia tan pequeña (10⁻⁴) que casi no influye, pero hay que ponerla porque está en el circuito.",
+ "Entre aleta y aleta la base también está en contacto con el aire, por convección. Su área es la superficie total de la base menos lo que tapan los pies de las 40 aletas (cada una ocupa t·w). Este camino va <b>en paralelo</b> con las aletas.",
+ "Monto el circuito: base en serie con el paralelo (aletas ∥ hueco). El paralelo: <span class=fr><span>1</span><span>0,139</span></span> = 7,19 y <span class=fr><span>1</span><span>5,79</span></span> = 0,173 → suma 7,37 → R = 0,136 K/W. El coeficiente global U es el que, multiplicado por el área de la placa, da el mismo calor: q = UAΔT = <span class=fr><span>ΔT</span><span>R</span></span> → U = <span class=fr><span>1</span><span>A·R</span></span>.",
+ "La placa (3 mm, k = 16) va en serie con el disipador. El calor máximo es el que hace que la cara de la placa llegue a T<sub>máx</sub> = 50 ºC. q = <span class=fr><span>ΔT<sub>total</sub></span><span>R<sub>total</sub></span></span>.",
+ "Para comparar, el mismo problema sin disipador: placa + convección directa al aire con el área de la placa (R = <span class=fr><span>1</span><span>hA</span></span> = <span class=fr><span>1</span><span>24·0,0216</span></span> = 1,929). Δq (%) = <span class=fr><span>nuevo − viejo</span><span>viejo</span></span>·100. Sale un aumento enorme (~13 veces más calor): por eso se ponen disipadores."]},
+/* ============ EXAMEN 2023/24 · P1 ============ */
+"ex-e2023-0":{plan:"Bombeo entre dos depósitos <b>abiertos</b> (p = 0 en las dos superficies). Piden h<sub>μ</sub> y la potencia consumida. Camino: <b>tablas → v → Re, f, f<sub>T</sub> → pérdidas → energía entre superficies (sale h<sub>B</sub>) → potencia con η</b>.",
+s:[
+ "Agua a 20 ºC: Tabla A (γ = 9,79 kN/m³, ν = 1,02×10⁻⁶ m²/s). 2½″ cal. 40: Tabla F1. Pasar L/min a m³/s: se divide entre 60 (min → s) y entre 1000 (L → m³), o sea entre 60 000. <span class=fr><span>850</span><span>60 000</span></span> = 0,01417 m³/s.",
+ "Continuidad, igual que siempre: v = <span class=fr><span>V̇</span><span>A</span></span>. Calcula ya <span class=fr><span>v²</span><span>2g</span></span> = <span class=fr><span>4,59²</span><span>19,62</span></span> = <span class=fr><span>21,07</span><span>19,62</span></span> = 1,074 m, porque lo usarás en todas las pérdidas.",
+ "Con ν (viscosidad cinemática) Reynolds es <span class=fr><span>vD</span><span>ν</span></span>, sin ρ. Re = 2,8×10⁵ → turbulento. ε<sub>r</sub> = <span class=fr><span>4,6×10⁻⁵</span><span>0,0627</span></span> = 7,3×10⁻⁴. Con esos dos valores, Moody da f = 0,0195; siguiendo la curva hasta la zona horizontal, f<sub>T</sub> = 0,018.",
+ "Darcy: <span class=fr><span>L</span><span>D</span></span> = <span class=fr><span>100</span><span>0,0627</span></span> = 1595 → 0,0195·1595 = 31,10 → 31,10·1,074 = 33,40 m.",
+ "Los mismos accesorios que en el examen de 2025: entrada borde cuadrado (K = 0,5), compuerta ½ abierta (<span class=fr><span>L<sub>e</sub></span><span>D</span></span> = 160), verificación tipo bola (150), 2 codos estándar (30 cada uno) y salida al depósito (K = 1).",
+ "Suma de todas las pérdidas: 33,40 (lineal) + 8,69 (locales) = 42,1 m.",
+ "Entre las dos superficies libres: p = 0 (abiertos) y v ≈ 0 (depósitos grandes). Solo quedan las alturas, la bomba y las pérdidas. La bomba tiene que subir el agua 30 m y además vencer los 42,1 m de pérdidas: más de la mitad de su trabajo se va en rozamiento.",
+ "Potencia que recibe el agua: γV̇h<sub>B</sub> = 9790·0,01417·72,12 = 10 005 W. La bomba consume más porque η &lt; 1: Ẇ<sub>cons</sub> = <span class=fr><span>10 005</span><span>0,80</span></span> = 12 506 W ≈ 12,5 kW. Recuerda: en bombas el rendimiento <b>divide</b>; en turbinas y motores, <b>multiplica</b>."]},
+/* ============ EXAMEN 2023/24 · P2 ============ */
+"ex-e2023-1":{plan:"Tubo con 8 aletas rectas longitudinales (a lo largo del tubo). Todo se hace <b>por metro de tubo</b> (R′ en m·K/W, q′ en W/m). Conocemos la temperatura de la superficie exterior del tubo (70 ºC), así que para el calor solo hace falta la parte exterior del circuito; luego, con ese q′, vamos hacia dentro para sacar la temperatura del agua.",
+s:[null,
+ "Aleta recta rectangular: L<sub>c</sub> = 0,015 + <span class=fr><span>0,001</span><span>2</span></span> = 0,0155 m. A<sub>p</sub> = 0,0155·0,001 = 1,55×10⁻⁵ m². Abscisa: 0,0155<sup>1,5</sup> = 0,00193; <span class=fr><span>h</span><span>kA<sub>p</sub></span></span> = <span class=fr><span>150</span><span>186·1,55×10⁻⁵</span></span> = 52 030 → raíz = 228; 0,00193·228 = 0,44 → Gráfico I.1: η ≈ 88-89 %.",
+ "Como las aletas van a lo largo del tubo, por cada metro de tubo cada aleta tiene 1 m de \"ancho\". Su área por metro son sus dos caras: 2·L<sub>c</sub>·1 m. Resistencia = <span class=fr><span>1</span><span>ηhA′</span></span>.",
+ "Las 8 aletas en paralelo: <span class=fr><span>R′<sub>aleta</sub></span><span>8</span></span>. El tubo entre aletas queda al aire: perímetro exterior 2πr₂ menos lo que tapan los 8 pies de aleta (8·t). Ese hueco también va en paralelo.",
+ "Paralelo: <span class=fr><span>1</span><span>0,0302</span></span> = 33,1 y <span class=fr><span>1</span><span>0,04474</span></span> = 22,4 → suma 55,5 → R′ = 0,01803 m·K/W. Y como sabemos T<sub>s</sub> = 70 ºC, q′ = <span class=fr><span>70 − 20</span><span>0,01803</span></span>.",
+ "Ahora vamos hacia dentro: el mismo q′ atraviesa la convección interior y la pared de cobre (cilindro: resistencia logarítmica). Despejamos T<sub>agua</sub> = T<sub>s</sub> + q′·(R′<sub>h,int</sub> + R′<sub>Cu</sub>). La pared de cobre apenas resiste (9×10⁻⁵): casi todo el salto está en la convección interior."]},
+/* ============ EXAMEN 2022/23 · P1 ============ */
+"ex-e2022-0":{plan:"Aquí la energía no se aplica entre depósitos, sino entre puntos de la tubería: <b>B (salida de la bomba) → C (salida libre sobre el depósito)</b> para sacar p<sub>B</sub>, y luego <b>A (entrada) → B (salida)</b> a través de la bomba para sacar h<sub>B</sub>. Camino: tablas → v → f → h<sub>μ</sub> entre B y C → p<sub>B</sub> → h<sub>B</sub> → potencia.",
+s:[
+ "Agua a 10 ºC (Tabla A): γ = 9,81 kN/m³, ν = 1,30×10⁻⁶ m²/s. 1½″ cal. 40 (Tabla F1): D = 0,0409 m, A = 1,314×10⁻³ m². V̇ = <span class=fr><span>200</span><span>60 000</span></span> = 3,33×10⁻³ m³/s.",
+ "v = <span class=fr><span>V̇</span><span>A</span></span> = 2,54 m/s → <span class=fr><span>v²</span><span>2g</span></span> = <span class=fr><span>2,54²</span><span>19,62</span></span> = <span class=fr><span>6,45</span><span>19,62</span></span> = 0,33 m.",
+ "Re = <span class=fr><span>2,54·0,0409</span><span>1,30×10⁻⁶</span></span> = 8×10⁴ (turbulento). ε<sub>r</sub> = <span class=fr><span>4,6×10⁻⁵</span><span>0,0409</span></span> = 0,0011. Moody: f = 0,023 y, en la zona horizontal de esa curva, f<sub>T</sub> = 0,020.",
+ "Entre B y C solo están la tubería (27,5 m), la válvula de globo totalmente abierta (<span class=fr><span>L<sub>e</sub></span><span>D</span></span> = 340, Tabla L8) y un codo estándar (30). No hay entrada ni salida a depósito en este tramo (en C el agua sale libre).",
+ "En B y en C la velocidad es la misma (mismo tubo), así que los <span class=fr><span>v²</span><span>2g</span></span> se cancelan. En C, p = 0 (sale a la atmósfera). Lo que queda: la presión en B tiene que ser capaz de subir el agua 25 m y vencer 7,5 m de pérdidas → 32,5 m de columna de agua → ×9,81.",
+ "La bomba está entre A y B, que tienen la misma cota y el mismo diámetro: solo cambia la presión. Así que h<sub>B</sub> es la diferencia de presiones en metros de agua. Ojo con el signo: p<sub>A</sub> = −20 kPa (succión), así que la diferencia es 319 − (−20) = 339 kPa → <span class=fr><span>339</span><span>9,81</span></span> = 34,6 m.",
+ "Ẇ<sub>sum</sub> = 9810·3,33×10⁻³·34,6 = 1130 W → Ẇ<sub>cons</sub> = <span class=fr><span>1130</span><span>0,75</span></span> = 1507 W ≈ 1,5 kW."]},
+/* ============ EXAMEN 2022/23 · P2 ============ */
+"ex-e2022-1":{plan:"Disipador de aletas, pero ahora <b>el calor es dato (15 W)</b> y piden temperaturas. Primero se calcula la resistencia del disipador como siempre; después, con q conocido, se usa q = <span class=fr><span>ΔT</span><span>R</span></span> para ir sacando temperaturas de fuera hacia dentro.",
+s:[
+ "L<sub>c</sub> = 0,02 + <span class=fr><span>0,002</span><span>2</span></span> = 0,021 m; A<sub>p</sub> = 0,021·0,002 = 4,2×10⁻⁵ m². Abscisa: 0,00304·(<span class=fr><span>45</span><span>237·4,2×10⁻⁵</span></span>)<sup>1/2</sup> = 0,00304·67,2 = 0,205 → Gráfico I.1: η ≈ 97 %.",
+ "Área de una aleta: dos caras (2·0,15·0,021 = 0,0063) + dos cantos (2·0,002·0,02 = 0,00008) = 0,00634 m². R<sub>aleta</sub> = <span class=fr><span>1</span><span>ηhA</span></span>.",
+ "Mismo esquema que siempre: base (conducción, A = 0,10·0,15 = 0,015 m²) en serie con [20 aletas ∥ hueco entre aletas]. Hueco: 0,015 − 20·0,002·0,15 = 0,009 m². Paralelo: <span class=fr><span>1</span><span>0,181</span></span> + <span class=fr><span>1</span><span>2,47</span></span> = 5,52 + 0,40 = 5,93 → 0,169 K/W; más la base (casi nada).",
+ "U referido al área de la placa: U = <span class=fr><span>1</span><span>A·R</span></span>.",
+ "Con el disipador: el calor pasa por R<sub>disip</sub> desde la cara exterior de la placa (T₂) hasta el aire. Despejo T₂. Luego el mismo calor atraviesa la placa (pared plana, R = <span class=fr><span>L</span><span>kA</span></span>) desde T₁ hasta T₂: despejo T₁. Fíjate en que la placa apenas tiene salto (0,17 ºC).",
+ "Sin disipador, la cara T₂ da directamente al aire con el área de la placa: R = <span class=fr><span>1</span><span>hA</span></span> = <span class=fr><span>1</span><span>45·0,015</span></span> = 1,48 K/W, unas 9 veces más que con disipador. Por eso la placa se calienta ~20 ºC más."]},
+/* ============ EXAMEN 2021/22 · P1 ============ */
+"ex-e2021-0":{plan:"Bomba que <b>vierte a la atmósfera</b> en chorro libre (no a un depósito). Diferencia clave: en el punto final p = 0 pero <b>v ≠ 0</b>, así que aparece <span class=fr><span>v²</span><span>2g</span></span> en la ecuación de la energía y <b>no hay pérdida de salida</b>. La entrada es con proyección hacia adentro (K = 1).",
+s:[
+ "Agua 15 ºC (Tabla A): γ = 9,81 kN/m³, ν = 1,15×10⁻⁶ m²/s. 2½″ cal. 40 (Tabla F1): D = 0,0627 m, A = 3,090×10⁻³ m². V̇ = <span class=fr><span>475</span><span>60 000</span></span> = 7,917×10⁻³ m³/s.",
+ "v = <span class=fr><span>V̇</span><span>A</span></span> = 2,562 m/s → <span class=fr><span>v²</span><span>2g</span></span> = <span class=fr><span>6,56</span><span>19,62</span></span> = 0,335 m.",
+ "Re = <span class=fr><span>2,562·0,0627</span><span>1,15×10⁻⁶</span></span> = 1,4×10⁵. ε<sub>r</sub> = <span class=fr><span>4,6×10⁻⁵</span><span>0,0627</span></span> = 0,00073 → Moody: f = 0,021; zona horizontal: f<sub>T</sub> = 0,018.",
+ "Lineal: 0,021·(<span class=fr><span>12,90</span><span>0,0627</span></span>)·0,335 = 0,021·205,7·0,335 = 1,45 m. Entrada con proyección hacia adentro: K = 1,0 (Tabla de K). Válvula de globo abierta (340) y dos codos (30·2): f<sub>T</sub>·400·0,335 = 2,41 m. <b>No</b> se pone pérdida de salida porque el agua no entra en un depósito: sale en chorro y conserva su energía cinética, que va en el otro lado de la ecuación.",
+ "Del punto 1 (superficie del depósito: p = 0, v ≈ 0) al punto 2 (chorro: p = 0, v = 2,562 m/s, 0,65 m más alto). La bomba debe dar la energía cinética del chorro, subir 0,65 m y cubrir las pérdidas.",
+ "Ẇ<sub>sum</sub> = 9,81·7,92×10⁻³·5,2 = 0,404 kW → Ẇ<sub>cons</sub> = <span class=fr><span>0,404</span><span>0,75</span></span> = 0,54 kW.",
+ "Truco del examen: como la salida de la bomba descarga a la atmósfera prácticamente en el mismo punto (misma cota, misma sección), p<sub>salida</sub> = 0. A través de la bomba solo sube la presión en h<sub>B</sub>, así que a la entrada debe haber p = 0 − γh<sub>B</sub>: una presión negativa (succión)."]},
+/* ============ EXAMEN 2021/22 · P2 ============ */
+"ex-e2021-1":{plan:"Tubo con <b>aletas anulares</b> (discos alrededor del tubo): se usa el <b>Gráfico I.2</b>, que necesita además <span class=fr><span>r<sub>2c</sub></span><span>r₁</span></span> para elegir la curva. Todo por metro de tubo. Circuito: convección interior → pared del tubo → [aletas ∥ tubo entre aletas] → aire.",
+s:[
+ "Radios: r₀ = 12 mm (interior: 15 − 3), r₁ = 15 mm (base de la aleta), r₂ = 30 mm. r<sub>2c</sub> = r₂ + <span class=fr><span>t</span><span>2</span></span> = 31 mm → <span class=fr><span>r<sub>2c</sub></span><span>r₁</span></span> = <span class=fr><span>31</span><span>15</span></span> = 2,07 ≈ curva 2. L = r₂ − r₁ = 15 mm → L<sub>c</sub> = 16 mm; A<sub>p</sub> = 0,016·0,002 = 3,2×10⁻⁵ m². Abscisa: 0,016<sup>1,5</sup>·(<span class=fr><span>60</span><span>180·3,2×10⁻⁵</span></span>)<sup>1/2</sup> = 0,00202·102 = 0,21 → η ≈ 95 %.",
+ "Área de una aleta anular: las dos caras del disco (corona circular), usando r<sub>2c</sub> para incluir la punta: 2π(0,031² − 0,015²) = 2π·(0,000961 − 0,000225) = 2π·0,000736 = 4,62×10⁻³ m².",
+ "En 1 m hay 200 aletas en paralelo → <span class=fr><span>R</span><span>200</span></span>. El tubo entre aletas: por cada metro, la parte libre es 1 − n·t = 1 − 200·0,002 = 0,6 m de longitud. Área = 2πr₁·0,6.",
+ "La convección interior (r₀ = 12 mm) y la pared de aluminio (logarítmica) van en serie con el paralelo exterior. R′<sub>tot</sub> = 0,0663 + 0,0002 + 0,0179 = 0,0844 m·K/W.",
+ "Con aletas: <span class=fr><span>130</span><span>0,0844</span></span>. Sin aletas cambia solo la parte exterior: convección directa sobre el tubo, <span class=fr><span>1</span><span>60·2π·0,015</span></span> = 0,177 → R′<sub>tot</sub> = 0,243. ΔT = 155 − 25 = 130 ºC.",
+ "Aumento en %: <span class=fr><span>con − sin</span><span>sin·100</span></span>. La longitud: si cada metro disipa 1540 W, para 5000 W hacen falta <span class=fr><span>5000</span><span>1540</span></span> metros."]},
+/* ============ EXAMEN 2019/20 ============ */
+"ex-e2019-0":{plan:"Venturi con manómetro: <b>tres ecuaciones</b> (energía entre 1 y 2, continuidad y manómetro) y una incógnita (V̇). Se combinan para llegar a la fórmula del Venturi.",
+s:[
+ "Sin pérdidas, sin bomba y horizontal (z₁ = z₂). La ecuación de la energía dice que lo que pierde la presión lo gana la velocidad: al estrecharse, el agua acelera y la presión baja.",
+ "Las dos velocidades son incógnita, pero están ligadas por la continuidad (el mismo caudal pasa por las dos secciones). Sustituyo v₁ = <span class=fr><span>V̇</span><span>A₁</span></span> y v₂ = <span class=fr><span>V̇</span><span>A₂</span></span> en la energía, saco V̇² factor común y despejo. Así llegas a la fórmula del Venturi, que puedes usar directamente.",
+ "El manómetro diferencial da p₁ − p₂: el desnivel h del mercurio por (γ<sub>Hg</sub> − γ<sub>agua</sub>). Se resta γ<sub>agua</sub> porque en las dos ramas, por encima del mercurio, hay agua, y esa columna se compensa en parte. γ<sub>Hg</sub> = 13,54·9,81 = 132,8 kN/m³; agua a 60 ºC: 9,65 kN/m³ (Tabla A).",
+ "Áreas en m²: 20 cm² = 20×10⁻⁴ m²; 5 cm² = 5×10⁻⁴ m². Dentro de la raíz: 2·9,81·30,8 = 604,3; (20×10⁻⁴)² − (5×10⁻⁴)² = 4×10⁻⁶ − 0,25×10⁻⁶ = 3,75×10⁻⁶ → <span class=fr><span>604,3</span><span>9,65·3,75×10⁻⁶</span></span> = 1,67×10⁷ → raíz = 4087. Por A₁A₂ = 10⁻⁶ → 4,1×10⁻³ m³/s."]},
+"ex-e2019-1":{plan:"Bomba de aceite: conocemos las presiones de entrada (A) y salida (B) y la potencia consumida. Se aplica la energía <b>de A a B a través de la bomba</b> para sacar h<sub>B</sub>; aquí los diámetros son distintos, así que <b>sí cuenta la diferencia de <span class=fr><span>v²</span><span>2g</span></span></b>.",
+s:[
+ "Peso específico del aceite: sg·γ<sub>agua</sub>. Velocidades con la continuidad en cada tubería: 3″ (A = 4,768×10⁻³ m²) en la succión y 2″ (A = 2,168×10⁻³ m²) en la descarga. Caudal: 14 L/s = 0,014 m³/s.",
+ "Re con ν = 6,70×10⁻⁵ m²/s (dato). Sale 5060: turbulento (aunque cerca de la transición). Con ε<sub>r</sub> = <span class=fr><span>4,6×10⁻⁵</span><span>0,0525</span></span> = 0,00088 → Moody f = 0,04 y f<sub>T</sub> = 0,019.",
+ "En los 1,5 m de descarga: Darcy 0,04·28,6·2,127 = 2,43 m; codo estándar (<span class=fr><span>L<sub>e</sub></span><span>D</span></span> = 30) y verificación tipo giratorio (100): 0,019·130·2,127 = 5,25 m. Las pérdidas de la succión se desprecian (no hay datos de longitud).",
+ "Energía de A a B: entra presión, velocidad y altura en A, más la bomba; sale todo eso en B, más las pérdidas. Despejo h<sub>B</sub> término a término: presión (31,7 m) + velocidad (1,67 m) + altura (1 m) + pérdidas (7,68 m).",
+ "Potencia que llega al fluido: γ (kN/m³)·V̇ (m³/s)·h<sub>B</sub> (m) = kW directamente.",
+ "η = <span class=fr><span>lo que recibe el fluido</span><span>lo que consume la bomba</span></span>."]},
+"ex-e2019-2":{plan:"Transistor sobre placa: un <b>circuito en serie</b> de tres resistencias (contacto, conducción en la placa y convección + radiación en paralelo hacia el aire). Se calcula R total, luego q, y luego temperaturas intermedias.",
+s:[
+ "Resistencia de contacto: el dato viene por unidad de área (R″<sub>c</sub>, m²K/W), así que se divide entre el área. La placa es una pared plana: <span class=fr><span>L</span><span>kA</span></span>. Convección y radiación salen de la misma superficie hacia el mismo ambiente: <b>en paralelo</b>, lo que equivale a sumar los coeficientes: 4 + 7,3 = 11,3 W/(m²K).",
+ "Serie: se suman. 0,6875 + 0,0625 + 221,24 = 222,0 K/W. La temperatura máxima permitida (85 ºC) marca la potencia máxima.",
+ "Solo la resistencia exterior separa la cara de la placa del aire.",
+ "La radiación se linealiza: se iguala la ley de Stefan-Boltzmann con un \"h<sub>rad</sub>·ΔT\" y se despeja. Temperaturas siempre en kelvin: 84,8 + 273 = 357,8 K; 25 + 273 = 298 K. Sale 7,26 ≈ 7,3: el dato del enunciado está justificado."]},
+/* ============ EXAMEN 2018/19 ============ */
+"ex-e2018-0":{plan:"Tubo de refrigerante con aletas anulares. Atención: el calor va <b>de fuera hacia dentro</b> (el refrigerante está a −5 ºC y el aire a 30 ºC), así que q′ sale negativo con el criterio interior → exterior. Mismo método que 2021: aletas anulares (Gráfico I.2), por metro, aletas ∥ hueco.",
+s:[
+ "Separación entre aletas 4,5 mm + espesor 0,5 mm = 5 mm por aleta → en 1 m caben <span class=fr><span>1</span><span>0,005</span></span> = 200 aletas. Radios: r₀ = 9 mm, r₁ = 11 mm, r₂ = 19 mm.",
+ "Abscisa: L<sub>c</sub><sup>1,5</sup> = 0,00825<sup>1,5</sup> = 7,49×10⁻⁴; <span class=fr><span>h</span><span>kA<sub>p</sub></span></span> = <span class=fr><span>150</span><span>186·4,125×10⁻⁶</span></span> = 195 500 → raíz 442; 7,49×10⁻⁴·442 = 0,33. Curva <span class=fr><span>r<sub>2c</sub></span><span>r₁</span></span> ≈ 1,75 → η ≈ 90 %.",
+ "Área de una aleta: 2π(0,01925² − 0,011²) = 1,568×10⁻³ m². Las 200 aletas en paralelo: R′ = <span class=fr><span>1</span><span>n·η·h·A</span></span>.",
+ "Hueco entre aletas: cada aleta deja 4,5 mm de tubo libre, 200·0,0045 = 0,9 m de cada metro. Área = 2π·0,011·0,9.",
+ "Serie: convección interior (<span class=fr><span>1</span><span>1500·2π·0,009</span></span> = 0,01179) + cobre (casi nada) + paralelo exterior. ΔT = −5 − 30 = −35 ºC → el signo menos indica que el calor entra en el tubo.",
+ "U referido al interior: el área de referencia es la interior, 2πr₀ por metro.",
+ "Sin aletas, la convección exterior pasa a ser <span class=fr><span>1</span><span>150·2π·0,011</span></span> = 0,0965 m·K/W, la más grande del circuito. Con aletas se divide entre ~5 → se justifica de sobra."]},
+"ex-e2018-1":{plan:"Bombeo de un depósito abierto a un tanque <b>presurizado</b> (p₂ = 240 kPa): la bomba tiene que dar, además de la altura y las pérdidas, esa presión. El apartado c) es hidrostática pura (todo parado).",
+s:[
+ "Mismo tubo y caudal que el examen de 2023 (2½″, 850 L/min): v = 4,59 m/s, <span class=fr><span>v²</span><span>2g</span></span> = 1,074 m, f = 0,0195, f<sub>T</sub> = 0,018.",
+ "Lineal: 0,0195·(<span class=fr><span>112,5</span><span>0,0627</span></span>)·1,074 = 37,58 m. Entrada borde cuadrado (0,5) + salida (1,0). Compuerta totalmente abierta (<span class=fr><span>L<sub>e</sub></span><span>D</span></span> = 8), verificación giratoria (100), 2 codos (60): f<sub>T</sub>·168·1,074 = 3,25 m.",
+ "Del punto 1 (superficie abierta: p = 0, v ≈ 0) al 2 (superficie presurizada: p₂ = 240 kPa, v ≈ 0, 25 m más alto). La presión del tanque se pasa a metros dividiendo entre γ: <span class=fr><span>240</span><span>9,79</span></span> = 24,5 m.",
+ "Ẇ<sub>sum</sub> = γV̇h<sub>B</sub> = 9,79·0,01417·91,95 = 12,75 kW → con η = 0,82: 15,6 kW.",
+ "Con el agua parada no hay pérdidas ni velocidad: solo hidrostática. La válvula está 28 m por debajo de la superficie del tanque 2, que además tiene 240 kPa encima. p = p₂ + γh."]},
+/* ============ EJERCICIOS NUEVOS ============ */
+"pr-1":{plan:"Bombeo entre depósitos abiertos, el caso más sencillo de P1. Camino: <b>tablas → v → Re, f, f<sub>T</sub> → pérdidas → h<sub>B</sub> = Δz + h<sub>μ</sub> → potencia</b>.",
+s:[
+ "V̇ = <span class=fr><span>600</span><span>60 000</span></span> = 0,01 m³/s. 3″ cal. 40 (Tabla F1): A = 4,768×10⁻³ m², D = 0,0779 m. <span class=fr><span>v²</span><span>2g</span></span> = <span class=fr><span>2,10²</span><span>19,62</span></span> = 0,224 m.",
+ "Agua 20 ºC: ν = 1,02×10⁻⁶. ε<sub>r</sub> = <span class=fr><span>4,6×10⁻⁵</span><span>0,0779</span></span> = 5,9×10⁻⁴. Moody: f = 0,0197; zona horizontal f<sub>T</sub> = 0,0173.",
+ "Lineal: 0,0197·(<span class=fr><span>80</span><span>0,0779</span></span>)·0,224 = 0,0197·1027·0,224 = 4,53 m. Entrada (0,5) + salida (1,0) = 1,5. Locales con <span class=fr><span>L<sub>e</sub></span><span>D</span></span> (Tabla L8): 3 codos (3·30 = 90) + compuerta abierta (8) + verificación giratoria (100) = 198.",
+ "Depósitos abiertos: p = 0 y v ≈ 0 en las dos superficies. La bomba solo tiene que subir 18 m y vencer las pérdidas.",
+ "γV̇h<sub>B</sub> = 9790·0,01·23,6 = 2310 W → /0,78 = 2,97 kW."]},
+"pr-2":{plan:"Ahora el depósito de partida está <b>presurizado</b>: esa presión <b>ayuda</b> a la bomba (empuja el agua), así que se resta. Apartado c): hidrostática con la bomba parada.",
+s:[
+ "V̇ = <span class=fr><span>1200</span><span>60 000</span></span> = 0,02 m³/s. 4″ (Tabla F1): A = 8,213×10⁻³ m², D = 0,1023 m. Agua 15 ºC: ν = 1,15×10⁻⁶ → Re = 2,2×10⁵; ε<sub>r</sub> = 4,5×10⁻⁴ → f = 0,0184; f<sub>T</sub> = 0,0163.",
+ "Lineal: 0,0184·(<span class=fr><span>150</span><span>0,1023</span></span>)·0,302 = 8,16 m. Entrada + salida: 1,5·0,302. Locales: 2 codos (60) + compuerta abierta (8) + verificación tipo bola (150) = 218.",
+ "La presión del tanque 1 está a la izquierda de la ecuación (aporta energía), así que al despejar h<sub>B</sub> se resta: <span class=fr><span>50</span><span>9,81</span></span> = 5,10 m que la bomba se ahorra.",
+ "Con la compuerta cerrada y la bomba parada, la válvula de verificación aguanta la columna de agua del depósito 2 (abierto) que tiene encima: 14 m."]},
+"pr-3":{plan:"Aceite muy viscoso → hay que <b>comprobar el régimen antes de ir al Moody</b>. Si Re &lt; 2000, f = <span class=fr><span>64</span><span>Re</span></span> y no se usa el diagrama.",
+s:[
+ "2″ cal. 40: A = 2,168×10⁻³ m², D = 0,0525 m. v = <span class=fr><span>0,0015</span><span>0,002168</span></span> = 0,692 m/s. Re con ν: 1816 &lt; 2000 → laminar.",
+ "En laminar, f no depende de la rugosidad: solo de Re (ley de Hagen-Poiseuille). <span class=fr><span>64</span><span>1816</span></span> = 0,0352.",
+ "Darcy: <span class=fr><span>L</span><span>D</span></span> = <span class=fr><span>50</span><span>0,0525</span></span> = 952; <span class=fr><span>v²</span><span>2g</span></span> = <span class=fr><span>0,692²</span><span>19,62</span></span> = 0,0244 m → 0,0352·952·0,0244 = 0,82 m.",
+ "h<sub>B</sub> = 5 + 0,82. γ del aceite = 0,9·9,81 = 8,83 kN/m³. Ẇ = 8830·0,0015·5,82 = 77 W → /0,7 = 110 W."]},
+"pr-4":{plan:"Venturi horizontal: igual que el examen de 2019. <b>Manómetro → energía + continuidad → V̇ → velocidades</b>.",
+s:[
+ "Agua 20 ºC: γ = 9,79 kN/m³. (132,8 − 9,79) = 123,0 → ·0,18 = 22,14 kPa.",
+ "Áreas: A₁ = <span class=fr><span>π·0,1²</span><span>4</span></span> = 7,854×10⁻³ m²; A₂ = <span class=fr><span>π·0,05²</span><span>4</span></span> = 1,963×10⁻³ m². Dentro de la raíz: 2·9,81·22,14 = 434,4; A₁² − A₂² = 6,169×10⁻⁵ − 0,385×10⁻⁵ = 5,784×10⁻⁵ → <span class=fr><span>434,4</span><span>9,79·5,784×10⁻⁵</span></span> = 7,67×10⁵ → raíz 876. A₁A₂ = 1,542×10⁻⁵ → V̇ = 0,0135 m³/s.",
+ "Comprobación: <span class=fr><span>v₂</span><span>v₁</span></span> = (<span class=fr><span>D₁</span><span>D₂</span></span>)² = 4 → <span class=fr><span>6,88</span><span>1,72</span></span> = 4 ✓."]},
+"pr-5":{plan:"Igual que el P2 de 2025: placa + disipador. <b>L<sub>c</sub>, A<sub>p</sub> → η → R<sub>aleta</sub> → R<sub>25</sub>, R<sub>base</sub>, R<sub>entre</sub> → R<sub>disip</sub>, U → q<sub>máx</sub> → % de aumento</b>.",
+s:[
+ "L<sub>c</sub> = 0,025 + 0,00075 = 0,02575 m; A<sub>p</sub> = 0,02575·0,0015 = 3,86×10⁻⁵ m². Abscisa: 0,02575<sup>1,5</sup> = 0,00413; (<span class=fr><span>30</span><span>200·3,86×10⁻⁵</span></span>)<sup>1/2</sup> = 62,3 → 0,26 → η ≈ 96 %.",
+ "Dos caras (2·0,12·0,02575 = 0,00618) + dos cantos (2·0,0015·0,025 = 0,000075) → 6,26×10⁻³ m².",
+ "R<sub>25</sub> = <span class=fr><span>5,56</span><span>25</span></span> = 0,222. Base: <span class=fr><span>0,001</span><span>200·0,012</span></span> = 4,2×10⁻⁴. Hueco: 0,012 − 25·0,0015·0,12 = 0,0075 m² → <span class=fr><span>1</span><span>30·0,0075</span></span> = 4,44. Paralelo: <span class=fr><span>1</span><span>0,222</span></span> + <span class=fr><span>1</span><span>4,44</span></span> = 4,50 + 0,225 = 4,73 → 0,211; + base = 0,212 K/W.",
+ "Placa en serie con el disipador. ΔT = 70 − 30 = 40 ºC.",
+ "Sin disipador: R = 0,0111 + <span class=fr><span>1</span><span>30·0,012</span></span> = 0,0111 + 2,778 = 2,789 K/W."]},
+"pr-6":{plan:"Tubo con aletas anulares, como el P2 de 2021: <b>Gráfico I.2 → R de una aleta → aletas ∥ hueco → serie con convección interior y pared → q′ → comparación y longitud</b>.",
+s:[
+ "r₁ = 12,5 mm, r₂ = 25 mm, t = 1 mm → L = 12,5 mm, L<sub>c</sub> = 13 mm, A<sub>p</sub> = 1,3×10⁻⁵ m². Abscisa: 0,013<sup>1,5</sup> = 0,00148; (<span class=fr><span>40</span><span>200·1,3×10⁻⁵</span></span>)<sup>1/2</sup> = 124 → 0,18 → curva 2 → η ≈ 97 %. A<sub>a</sub> = 2π(0,0255² − 0,0125²) = 3,10×10⁻³ m².",
+ "150 aletas en paralelo: <span class=fr><span>8,31</span><span>150</span></span> = 0,0554. Hueco: 1 − 150·0,001 = 0,85 m libres por metro → <span class=fr><span>1</span><span>40·2π·0,0125·0,85</span></span> = 0,374.",
+ "Convección interior: <span class=fr><span>1</span><span>300·2π·0,010</span></span> = 0,0531. Pared: <span class=fr><span>ln(<span class=fr><span>12,5</span><span>10</span></span>)</span><span>2π·200</span></span> = 0,0002. ΔT = 90 − 20 = 70 ºC.",
+ "Sin aletas: 0,0531 + 0,0002 + <span class=fr><span>1</span><span>40·2π·0,0125</span></span> = 0,0531 + 0,0002 + 0,318 = 0,372 → 188 W/m. Longitud para 2 kW: <span class=fr><span>2000</span><span>690</span></span>."]},
+"pr-7":{plan:"Pared compuesta plana: <b>todo en serie</b>. Se trabaja por unidad de área (R″) y al final se multiplica por el área.",
+s:[
+ "Convección interior <span class=fr><span>1</span><span>8</span></span> = 0,125; dos chapas <span class=fr><span>2·0,002</span><span>45</span></span> = 0,0001; poliuretano <span class=fr><span>0,06</span><span>0,026</span></span> = 2,308; dos contactos 2·0,1 = 0,2; convección exterior <span class=fr><span>1</span><span>10</span></span> = 0,1. El aislante se lleva casi toda la resistencia.",
+ "ΔT = 30 − (−18) = 48 ºC.",
+ "Desde el aire exterior a la superficie solo hay convección. La superficie está un poco por debajo de 30 ºC porque el calor entra hacia el interior frío."]},
+"pr-8":{plan:"Problema de <b>radio crítico</b>: en cables finos, añadir aislante puede <b>aumentar</b> la pérdida de calor hasta r = r<sub>cr</sub>, porque crece el área de convección más de lo que crece la resistencia de conducción.",
+s:[
+ "r<sub>cr</sub> = <span class=fr><span>k</span><span>h</span></span> para cilindros. 12,5 mm es mucho más que el radio del cable (2 mm): estamos por debajo del radio crítico.",
+ "Sin aislante, solo convección sobre el cable: área por metro 2πr₁.",
+ "Cada caso con su radio exterior r: conducción logarítmica + convección sobre 2πr. El máximo de q′ está justo en r<sub>cr</sub>; con 25 mm el aislante ya empieza a aislar, pero todavía disipa más que el cable desnudo. Para un cable eléctrico esto es bueno: se refrigera mejor."]},
+"pr-9":{plan:"Bomba con <b>dos diámetros distintos</b>: cada tramo tiene su v, su Re, su f y su f<sub>T</sub>, y sus pérdidas se calculan por separado con <b>su propio</b> <span class=fr><span>v²</span><span>2g</span></span>. Luego se suman.",
+s:[null,
+ "4″: A = 8,213×10⁻³ m², D = 0,1023 m. ε<sub>r</sub> = 4,5×10⁻⁴.",
+ "Lineal: 0,0182·(<span class=fr><span>10</span><span>0,1023</span></span>)·0,302 = 0,54 m. Entrada borde cuadrado: 0,5·0,302 = 0,15 m. Compuerta abierta (8): 0,0163·8·0,302 = 0,04 m.",
+ "3″: A = 4,768×10⁻³ m², D = 0,0779 m. La velocidad es mayor porque el tubo es más estrecho: <span class=fr><span>v²</span><span>2g</span></span> es 3 veces la de la succión.",
+ "Lineal: 0,0186·(<span class=fr><span>60</span><span>0,0779</span></span>)·0,897 = 12,87 m. Verificación giratoria (100) + 3 codos (90) = 190. Salida al depósito: K = 1 con la v de la descarga.",
+ "Depósitos abiertos: h<sub>B</sub> = Δz + todas las pérdidas. Casi todas están en la descarga (más rápida y más larga)."]},
+"pr-10":{plan:"Tubería aislada (cilindros en serie). <b>R′ de cada capa → q′ → temperaturas con q′ = <span class=fr><span>ΔT</span><span>R′</span></span> → U → radio crítico</b>.",
+s:[
+ "Radios: 40 → 44 mm (acero) → 94 mm (44 + 50 de lana). Convección interior <span class=fr><span>1</span><span>1000·2π·0,04</span></span>; conducción logarítmica en cada capa; convección exterior sobre r = 0,094 m. El aislante es casi toda la resistencia.",
+ "ΔT = 180 − 20 = 160 ºC.",
+ "Para la superficie exterior uso la última resistencia (convección exterior): T<sub>s</sub> = T∞ + q′R′<sub>h,ext</sub>. Para la interfase acero-aislante voy desde el vapor y resto la caída en la convección interior y en el acero.",
+ "U referido al exterior: área de referencia 2πr₂ por metro, con r₂ = 0,094 m.",
+ "r<sub>cr</sub> = <span class=fr><span>k<sub>aislante</sub></span><span>h</span></span> = 4 mm. El radio de la tubería (44 mm) ya es mucho mayor: cualquier espesor de aislante reduce las pérdidas."]}
+});
+</script>
+<script>window.EXP = window.EXP || {};
+Object.assign(window.EXP, {
+/* ===== II-1 ===== */
+"II-1-1":{plan:"Chip que genera calor en su cara inferior. El calor solo puede salir hacia arriba: <b>atraviesa el chip (conducción) y pasa al fluido (convección)</b>, dos resistencias en serie. La potencia máxima es la que lleva la cara caliente justo al límite de 85 ºC.",
+s:[null,
+ "En serie se suman las resistencias. Como las dos tienen A en el denominador, saco A factor común: R<sub>k</sub> + R<sub>h</sub> = <span class=fr><span><span class=fr><span>t</span><span>k</span></span> + <span class=fr><span>1</span><span>h</span></span></span><span>A</span></span>. Así queda P = <span class=fr><span>A·ΔT</span><span><span class=fr><span>t</span><span>k</span></span> + <span class=fr><span>1</span><span>h</span></span></span></span>. Ventaja: trabajas por unidad de área y es más difícil equivocarse.",
+ "ΔT = 85 − 15 = 70 ºC. Fíjate en que <span class=fr><span>t</span><span>k</span></span> (6,67×10⁻⁶) es casi nada al lado de <span class=fr><span>1</span><span>h</span></span> (0,005): <b>casi toda la resistencia está en el aire</b>. Por eso, para enfriar más, lo que hay que mejorar es h.",
+ "Para saber cuánto cae la temperatura dentro del chip, aplico q = <span class=fr><span>ΔT</span><span>R</span></span> solo a la resistencia de conducción. Es un salto ridículo (0,09 ºC): el chip es prácticamente isotermo.",
+ "Mismo cálculo con h = 3000: <span class=fr><span>1</span><span>h</span></span> = <span class=fr><span>1</span><span>3000</span></span> = 3,33×10⁻⁴, y la suma con <span class=fr><span>t</span><span>k</span></span> da 3,4×10⁻⁴. La potencia se multiplica casi por 15: los líquidos dieléctricos refrigeran muchísimo mejor que el aire.",
+ "La radiación se estima con Stefan-Boltzmann (temperaturas en K) y se compara con la potencia total. Si es una pequeña fracción, despreciarla en los apartados anteriores era correcto. 357,9⁴ = 1,641×10¹⁰ y 288⁴ = 0,688×10¹⁰."]},
+"II-1-2":{plan:"Caldera con dos aislantes en serie y dos límites de temperatura. No conocemos el calor, pero sí <b>dos temperaturas a ambos lados de una resistencia</b>: T₄ (38 ºC) y el aire exterior (21 ºC), separados solo por la convección. De ahí sale q″, y con q″ conocido se despeja cada espesor.",
+s:[null,
+ "Regla de oro de los circuitos: empieza por la resistencia que tiene las dos temperaturas conocidas. La cara exterior no puede pasar de 38 ºC y el aire está a 21 ºC; entre ellos solo hay convección. Como todo está en serie, ese mismo q″ atraviesa todas las capas.",
+ "Entre T₃ (315 ºC, el máximo que aguanta la magnesia) y T₄ (38 ºC) solo está la magnesia: pared plana, q″ = <span class=fr><span>kΔT</span><span>L</span></span>. Despejo L.",
+ "Entre el gas interior (650 ºC) y T₃ hay tres resistencias en serie: convección interior, acero y aislante de alta temperatura. Despejo paso a paso: <span class=fr><span>650 − 315</span><span>187</span></span> = 1,791 m²K/W es la resistencia total que debe haber; le resto la convección (<span class=fr><span>1</span><span>150</span></span> = 0,00667) y el acero (<span class=fr><span>0,007</span><span>43</span></span> = 0,00016): quedan 1,784 para el aislante → L = 0,1·1,784.",
+ "U relaciona el calor con el salto total (gas interior → aire exterior), sin pasar por las temperaturas intermedias.",
+ "R″ es por m² (la inversa de U). La resistencia total de la caldera se obtiene dividiendo entre su área (10 m²): más área → menos resistencia."]},
+"II-1-3":{plan:"Pared compuesta con <b>dos materiales uno al lado del otro</b> (B y C). Como las caras perpendiculares a x se suponen isotermas, B y C tienen el mismo salto de temperatura → <b>en paralelo</b>. El conjunto va en serie con A y D.",
+s:[null,
+ "Cada capa es una pared plana: R = <span class=fr><span>L</span><span>kA</span></span>. A y D ocupan toda la sección (1 m²).",
+ "B y C ocupan cada uno la mitad de la sección según la figura (0,5 m²). En paralelo se suman las inversas: <span class=fr><span>1</span><span>0,0012</span></span> = 833 y <span class=fr><span>1</span><span>0,0015</span></span> = 667 → 1500 → R<sub>BC</sub> = <span class=fr><span>1</span><span>1500</span></span> = 6,67×10⁻⁴ K/W.",
+ "Total en serie. U referido al área total (1 m²). q = <span class=fr><span>ΔT</span><span>R</span></span> con ΔT = 30 ºC.",
+ "El boletín da 1652 W/(m²K): sale si B y C tuvieran 1 m² cada uno. Pregúntale al profesor qué área considera; en el examen, usa la de la figura y explica qué área tomas."]},
+"II-1-4":{plan:"Horno con aislante entre dos chapas. Hay que elegir el espesor para que la superficie exterior no pase de 60 ºC. Se diseña con el <b>caso más desfavorable</b> (horno y cocina a su máximo) y se igualan dos expresiones del mismo flujo de calor.",
+s:[null,
+ "El calor que va del horno a la superficie exterior (todas las capas menos la convección exterior) es el mismo que sale de la superficie al aire (solo la convección exterior). Igualo y despejo la incógnita L<sub>ais</sub>: paso el denominador multiplicando, aíslo <span class=fr><span>L<sub>ais</sub></span><span>k<sub>ais</sub></span></span> y multiplico por k<sub>ais</sub>.",
+ "<span class=fr><span>250 − 60</span><span>60 − 35</span></span> = <span class=fr><span>190</span><span>25</span></span> = 7,6 → por <span class=fr><span>1</span><span>h</span></span> = 0,1 → 0,76. Le resto <span class=fr><span>1</span><span>h</span></span> interior (0,1) y las dos chapas (<span class=fr><span>0,01</span><span>16,3</span></span> = 0,0006): 0,659 m²K/W. Por k<sub>ais</sub> = 0,043 → 0,0283 m ≈ 2,8 cm."]},
+"II-1-5":{plan:"Tubo con agua caliente en una habitación. Fuera hay <b>convección y radiación en paralelo</b>: se calcula h<sub>rad</sub> y se suma a h<sub>conv</sub>. Como conocemos la temperatura exterior del tubo, el calor sale solo de la parte exterior del circuito; después vamos hacia dentro.",
+s:[null,
+ "Se linealiza la radiación para tratarla como un h más. Temperaturas en K: 45 ºC = 318 K, 20 ºC = 293 K. 318⁴ − 293⁴ = 1,0226×10¹⁰ − 0,7370×10¹⁰ = 0,2856×10¹⁰ → ·0,8·5,67×10⁻⁸ = 129,5 → /25 = 5,2.",
+ "Como sabemos T₂ (45 ºC), no hace falta todo el circuito: entre T₂ y el aire solo está la convección + radiación exterior sobre el área 2πr₂ por metro.",
+ "El mismo q′ viene desde el agua atravesando la convección interior y la pared (logarítmica, por ser cilindro). Despejo T<sub>agua</sub>.",
+ "U referido a la superficie exterior: área 2πr₂ por metro y salto total agua → aire."]},
+"II-1-6":{plan:"Chimenea cilíndrica: se conocen q′ y las temperaturas a ambos lados del refractario → con la ecuación del cilindro se despeja <b>el radio interior</b> (aparece una exponencial). En b) k depende de T: se usa la <b>k media</b>.",
+s:[null,
+ "Conducción en un cilindro: q′ = <span class=fr><span>2πkΔT</span><span>ln(<span class=fr><span>r₂</span><span>r₁</span></span>)</span></span>. Para despejar r₁: paso ln al otro lado, ln(<span class=fr><span>r₂</span><span>r₁</span></span>) = <span class=fr><span>2πkΔT</span><span>q′</span></span>, y quito el logaritmo con la exponencial. <span class=fr><span>2π·0,5·225</span><span>2000</span></span> = 0,353 → e<sup>−0,353</sup> = 0,702 → r₁ = 0,400·0,702 = 0,281 m.",
+ "El mismo q′ atraviesa el hormigón. Despejo T₃ restando a T₂ la caída en esa capa: ln(<span class=fr><span>0,65</span><span>0,40</span></span>) = 0,486 → <span class=fr><span>2000·0,486</span><span>2π·1,1</span></span> = 140,5 → 200 − 140,5 = 59,5 ºC.",
+ "Si k varía linealmente con T, la solución exacta coincide con usar k evaluada a la temperatura media de la capa.",
+ "Mismo despeje con k<sub>m</sub>: <span class=fr><span>2π·1,0275·225</span><span>2000</span></span> = 0,726 → e<sup>−0,726</sup> = 0,484 → r₁ = 0,193 m. T₃ no cambia porque el hormigón tiene el mismo q′ y la misma T₂."]},
+"II-1-7":{plan:"Hilo eléctrico con aislante: el calor lo genera la corriente (I²R). La corriente máxima es la que lleva el cobre a la temperatura máxima del caucho. Apartado b): <b>radio crítico</b>.",
+s:[null,
+ "Dos resistencias en serie por metro: conducción en el caucho (cilindro) y convección sobre la superficie exterior (2πr₂ por metro).",
+ "El calor generado por metro (I²R′<sub>eléc</sub>) es el que sale por el circuito térmico. Despejo I: paso R′<sub>eléc</sub> dividiendo y hago la raíz. ΔT = 107 − 37 = 70 ºC; R′ total = 3,025.",
+ "r<sub>cr</sub> = <span class=fr><span>k</span><span>h</span></span>. Si el radio exterior es menor que r<sub>cr</sub>, al engordar el aislante crece más el área de convección que la resistencia de conducción: el cable se refrigera mejor.",
+ "Repito con r₂ = 7,5 mm: <span class=fr><span>ln(<span class=fr><span>7,5</span><span>1,295</span></span>)</span><span>2π·0,15</span></span> = 1,864; <span class=fr><span>1</span><span>20·2π·0,0075</span></span> = 1,061. La R total baja (2,925 frente a 3,025) → admite más corriente."]},
+"II-1-8":{plan:"Pared de frigorífico: siete resistencias en serie, por unidad de área. <b>R″ → U → q → temperatura superficial</b>.",
+s:[null,
+ "Dos convecciones con el mismo h = 5: <span class=fr><span>2</span><span>5</span></span> = 0,4. Dos chapas: <span class=fr><span>2·0,003</span><span>60</span></span> = 0,0001. Aislante <span class=fr><span>0,05</span><span>0,046</span></span> = 1,087. Dos contactos: 2·0,25 = 0,5.",
+ "Área 5 m², salto 25 − 4 = 21 ºC.",
+ "Entre el aire de la cocina y la chapa exterior solo hay convección; la superficie queda algo más fría que el aire (el calor entra al frigorífico)."]},
+"II-1-9":{plan:"Tubería de vapor con fibra de vidrio: <b>radio crítico → resistencia de conducción → añadir convecciones → calor</b>. Cuidado: el apartado b) pide solo la resistencia de las paredes; el c), todo el circuito.",
+s:[
+ "Si r<sub>cr</sub> es menor que el radio exterior de la tubería, cualquier capa de aislante reduce las pérdidas.",
+ "Dos capas cilíndricas en serie. <span class=fr><span>ln(<span class=fr><span>44</span><span>40</span></span>)</span><span>2π·15</span></span> = <span class=fr><span>0,0953</span><span>94,2</span></span> = 1,0×10⁻³; <span class=fr><span>ln(<span class=fr><span>74</span><span>44</span></span>)</span><span>2π·0,035</span></span> = <span class=fr><span>0,520</span><span>0,220</span></span> = 2,364. Para 20 m se divide entre la longitud.",
+ "Convección interior sobre r₁ (la cara mojada por el vapor) y exterior sobre r₃ (la superficie de la fibra).",
+ "ΔT = 300 − 15 = 285 ºC. Multiplico por 20 m."]},
+"II-1-10":{plan:"El mismo problema que el examen de 2019/20: transistor sobre placa de aluminio. Ver allí la explicación completa.",
+s:[
+ "Contacto: dato por m², se divide entre el área. Placa: pared plana. Convección + radiación en paralelo = sumar los h: 4 + 7,3 = 11,3.",
+ "En serie: 0,6875 + 0,0625 + 221,24 = 222,0. ΔT = 85 − 25 = 60.",
+ "Solo la resistencia exterior entre la cara y el aire.",
+ "Linealizar la radiación, temperaturas en K."]},
+/* ===== II-2 ===== */
+"II-2-1":{plan:"Aleta triangular por unidad de anchura. <b>Geometría → abscisa del Gráfico I.1 (curva triangular) → área real → q′</b>.",
+s:[
+ "En la triangular la punta es un filo (espesor 0), así que no se corrige la longitud. El área del perfil es la de un triángulo: <span class=fr><span>base·altura</span><span>2</span></span>.",
+ "0,1<sup>1,5</sup> = 0,0316; <span class=fr><span>35</span><span>235·0,002</span></span> = 74,5 → raíz 8,63; 0,0316·8,63 = 0,273. En la curva triangular, η ≈ 95 %.",
+ "Cada cara inclinada es la hipotenusa del triángulo de catetos L y <span class=fr><span>t</span><span>2</span></span> (Pitágoras). Por metro de anchura hay dos caras.",
+ "Calor = rendimiento por el calor ideal (toda la aleta a T<sub>b</sub>). ΔT = 100 ºC."]},
+"II-2-2":{plan:"Comparar dos formas de aleta del mismo material: cuál disipa más calor y cuál aprovecha mejor el material.",
+s:[
+ "L<sub>c</sub> = 20 + 3 = 23 mm (t = 6 mm). Abscisa: 0,023<sup>1,5</sup>·(<span class=fr><span>75</span><span>15·1,38×10⁻⁴</span></span>)<sup>1/2</sup> = 0,00349·190 = 0,66 → η ≈ 80 %.",
+ "Sin corrección de longitud. A<sub>p</sub> = <span class=fr><span>0,02·0,006</span><span>2</span></span> = 6×10⁻⁵ m². Abscisa 0,81 → curva triangular η ≈ 80 %.",
+ "Rectangular: dos caras de L<sub>c</sub> por metro. Triangular: dos hipotenusas, √(0,02² + 0,003²) = 0,0202 → ·2 = 0,0404 m. ΔT = 80 ºC.",
+ "Volumen por metro de anchura = área del perfil (rectángulo L·t o triángulo <span class=fr><span>L·t</span><span>2</span></span>). Se divide el calor entre el volumen y se pasa a cm³ (×10⁻⁶).",
+ null]},
+"II-2-3":{plan:"Tubo con 20 aletas rectas longitudinales. Se ve cómo cambia la mejora al acortar la aleta y, sobre todo, al subir mucho h (apartado d: <b>las aletas dejan de servir</b>).",
+s:[
+ "L<sub>c</sub> = 0,025 + 0,00075. Abscisa: 0,02575<sup>1,5</sup>·(<span class=fr><span>58</span><span>46·3,86×10⁻⁵</span></span>)<sup>1/2</sup> = 0,00413·180,7 = 0,746 → η ≈ 75 %.",
+ "Por metro de tubo, cada aleta tiene sus dos caras de L<sub>c</sub> × 1 m. ΔT = 70 ºC.",
+ "Desnudo: todo el perímetro 2πr. Con aletas: las 20 aletas más el perímetro que queda libre (2π·0,0125 − 20·0,0015 = 0,0785 − 0,030 = 0,0485 m).",
+ "Aleta más corta: más rendimiento (la punta está más cerca de la base), pero menos área → menos calor total.",
+ "Con h enorme la abscisa se sale del gráfico y hay que usar la fórmula analítica del rendimiento: m = √(<span class=fr><span>2·28 400</span><span>46·0,0015</span></span>) = 907. tanh(23,4) = 1, así que η = <span class=fr><span>1</span><span>23,4</span></span>.",
+ null]},
+"II-2-4":{plan:"Tubo con 350 aletas anulares por metro. <b>Gráfico I.2 → q de una aleta → q′ total (aletas + hueco) → U → aumento</b>.",
+s:[
+ "Curva del Gráfico I.2: <span class=fr><span>r<sub>2c</sub></span><span>r₁</span></span> = <span class=fr><span>22,25</span><span>8</span></span> = 2,78 → entre la 2 y la 4, cerca de la 3. Abscisa: 0,01425<sup>1,5</sup>·(<span class=fr><span>44</span><span>180·7,1×10⁻⁶</span></span>)<sup>1/2</sup> = 0,00170·185,6 = 0,315 → η ≈ 88 %.",
+ "Dos caras de una corona circular con r<sub>2c</sub>. ΔT = 15 ºC.",
+ "Hueco: de cada metro quedan 1 − 350·0,0005 = 0,825 m de tubo al aire.",
+ "U referido a la superficie del tubo sin aletas (2πr₁ por metro).",
+ "El aumento en % no depende de ΔT porque los dos calores son proporcionales a ΔT."]},
+"II-2-5":{plan:"Transistor cilíndrico con una funda de aletas. El circuito tiene <b>contacto + funda (cilindro) en serie con [12 aletas ∥ hueco]</b>.",
+s:[null,
+ "Aleta recta rectangular de H = 6 mm de alto. L<sub>c</sub> = L + <span class=fr><span>t</span><span>2</span></span>. Área: dos caras (H·L<sub>c</sub>) y dos cantos (t·L). 12 aletas en paralelo: /12.",
+ "Contacto: R″ dividida entre el área de contacto (2πr₁H). Funda: cilindro de r₁ a r₂ y altura H. Hueco: perímetro exterior menos los 12 pies de aleta, por la altura.",
+ "Serie: suma. La resistencia de contacto (13,3) es más de un tercio del total: un buen pegado térmico importa.",
+ "Con el mismo ΔT, q es inversamente proporcional a R: <span class=fr><span>q<sub>con</sub></span><span>q<sub>sin</sub></span></span> = <span class=fr><span>R<sub>sin</sub></span><span>R<sub>con</sub></span></span>.",
+ "ΔT = 80 − 20 = 60 ºC."]},
+"II-2-6":{plan:"Cilindro de motor con 5 aletas anulares. <b>Gráfico I.2 → calor de las aletas → calor del cilindro entre aletas → total → comparar sin aletas</b>.",
+s:[
+ "L = 45 − 25 = 20 mm; L<sub>c</sub> = 23 mm. <span class=fr><span>r<sub>2c</sub></span><span>r₁</span></span> ≈ 2 → curva 2. Abscisa 0,156 → η ≈ 95 %.",
+ "Cinco aletas iguales: 5 por el calor de una. 0,048² − 0,025² = 0,002304 − 0,000625 = 0,001679 m².",
+ "Cilindro libre: 0,15 m de altura menos lo que tapan 5 aletas de 6 mm (0,03 m).",
+ "Todo el cilindro (0,15 m) al aire, sin aletas."]},
+/* ===== III-1 ===== */
+"III-1-1":{plan:"Manómetro con varios líquidos. Se recorre el tubo de un punto de presión conocida al punto buscado sumando γh al bajar y restándolo al subir.",
+s:[null,
+ "Cada líquido tiene su peso específico: sg·γ<sub>agua</sub>.",
+ "Recorrido: desde la superficie abierta del Hg (p = 0), bajo 457 mm de Hg (+), subo 1,381 m de agua (−) y subo 0,50 m de gasolina (−) hasta el aire. Cada término es γ (kN/m³)·h (m) = kPa."]},
+"III-1-2":{plan:"Elegir tubería: se calcula el <b>área mínima</b> que cumple la limitación de velocidad y se busca en la tabla el primer tamaño con área mayor.",
+s:[
+ "L/min → m³/s: dividir entre 60 000.",
+ "Si v no puede pasar de 6 m/s, el área no puede bajar de <span class=fr><span>V̇</span><span>6</span></span>.",
+ "En la Tabla F1 busco la primera área de flujo ≥ 8,89×10⁻³ m². 4″ se queda corta; 5″ cumple. Compruebo la velocidad real."]},
+"III-1-3":{plan:"Venturi <b>vertical</b>: además del manómetro y la continuidad aparece la diferencia de cotas, que al final se cancela con la columna de agua del manómetro.",
+s:[null,
+ "Recorro el manómetro desde A hasta B: bajo por agua, cruzo el líquido manométrico (desnivel h) y subo por agua hasta B, que está 0,46 m más alto.",
+ "Al sustituir el manómetro en la energía, el término γ<sub>agua</sub>·0,46 se cancela con z<sub>A</sub> − z<sub>B</sub> = −0,46. Por eso el resultado no depende de la inclinación del Venturi.",
+ "<span class=fr><span>D<sub>A</sub></span><span>D<sub>B</sub></span></span> = <span class=fr><span>300</span><span>200</span></span> = 1,5 → al cuadrado 2,25. Sustituyo v<sub>B</sub> en función de v<sub>A</sub> y despejo: 2·9,81·0,32 = 6,28 → /4,06 = 1,546 → raíz = 1,24.",
+ "Área de A: <span class=fr><span>π·0,3²</span><span>4</span></span> = π·0,15² = 0,0707 m²."]},
+"III-1-4":{plan:"Sifón: el agua sube por encima del nivel del depósito y baja hasta la boquilla. <b>Energía A → F (velocidad del chorro) → caudal → presiones en cada punto → altura máxima</b> para que no haya vacío.",
+s:[
+ "Superficie A: p = 0, v ≈ 0. Chorro F: p = 0. Solo queda la diferencia de alturas convertida en velocidad (como una caída libre de 3 m).",
+ "Área de la boquilla: <span class=fr><span>π·0,025²</span><span>4</span></span> = 4,91×10⁻⁴ m².",
+ "Mismo tubo de 40 mm en B, C, D y E → misma velocidad: <span class=fr><span>V̇</span><span><span class=fr><span>π·0,04²</span><span>4</span></span></span></span> = <span class=fr><span>3,77×10⁻³</span><span>1,257×10⁻³</span></span> = 3,0 m/s.",
+ "Aplico la energía desde A hasta cada punto: la presión es lo que \"sobra\" de la altura después de pagar la velocidad. Los puntos más altos que A tienen presión negativa (succión).",
+ "La presión absoluta en C no puede ser menor que 0 (vacío): p<sub>C</sub> ≥ −101,3 kPa. Despejo la altura."]},
+"III-1-5":{plan:"Motor hidráulico (turbina): el fluido <b>da</b> energía, así que h<sub>R</sub> va restando en la ecuación. <b>v de salida → energía 1 → 2 → h<sub>R</sub> → potencia del fluido → potencia de salida (× η)</b>.",
+s:[null,
+ "Área: π·0,15² = 0,0707 m². v = <span class=fr><span>0,25</span><span>0,0707</span></span> = 3,54 m/s.",
+ "Lo que tiene el fluido arriba (10 m de altura) se reparte entre lo que se lleva el motor, las pérdidas (1,4 m) y la energía cinética del chorro de salida.",
+ "Potencia que el fluido entrega al motor.",
+ "En un motor el rendimiento multiplica: da menos potencia en el eje que la que recibe del fluido."]},
+"III-1-6":{plan:"Bomba con presiones conocidas a la entrada y a la salida y diámetros distintos. Se despeja h<sub>B</sub> término a término.",
+s:[
+ "Ecuación de la energía completa entre los puntos 1 y 2, con la bomba y las pérdidas. Despejo h<sub>B</sub> pasando todo lo demás al otro lado.",
+ "Cada tubería con su área de la Tabla F1.",
+ "Ojo con el signo de p₁ = −15,80 kPa: menos por menos, suma. γ = 9,43 kN/m³ (dato).",
+ "Potencia al fluido y consumida (el rendimiento divide).",
+ null]},
+/* ===== III-2 ===== */
+"III-2-1":{plan:"Pérdida por fricción en una tubería: <b>Re y ε<sub>r</sub> → Moody → Darcy por metro → potencia perdida</b>.",
+s:[null,
+ "Con μ (viscosidad dinámica) se usa Re = <span class=fr><span>ρvD</span><span>μ</span></span>. Turbulento → Moody.",
+ "Darcy dividido entre L: pérdida por metro. <span class=fr><span>v²</span><span>2g</span></span> = <span class=fr><span>28,09</span><span>19,62</span></span> = 1,432 m → <span class=fr><span>0,022</span><span>0,0381</span></span> = 0,577 → 0,827.",
+ "La potencia que se pierde es γ·V̇·h, con V̇ = vA = 5,3·1,140×10⁻³ = 6,04×10⁻³ m³/s."]},
+"III-2-2":{plan:"Tubería sin bomba entre A y B: la presión en A tiene que subir el líquido y vencer el rozamiento. <b>Energía A → B → v → Re → f → h<sub>μ</sub> → p<sub>A</sub></b>.",
+s:[
+ "Mismo diámetro en A y B → misma velocidad → los <span class=fr><span>v²</span><span>2g</span></span> se cancelan.",
+ "Área: π·0,025² = 1,963×10⁻³ m².",
+ "Plástico: tubo hidráulicamente liso → curva inferior del Moody (\"conductos lisos\").",
+ "<span class=fr><span>L</span><span>D</span></span> = <span class=fr><span>240</span><span>0,05</span></span> = 4800; <span class=fr><span>v²</span><span>2g</span></span> = 0,0441 m.",
+ "γ del benceno = 860·9,81 = 8,44 kN/m³.",
+ "Potencia que se disipa por rozamiento."]},
+"III-2-3":{plan:"Bomba entre un lago y un depósito, con las pérdidas locales <b>dadas como longitud equivalente</b>: se suman directamente a la longitud de la tubería.",
+s:[null,
+ "V̇ = <span class=fr><span>100</span><span>60 000</span></span>. v = <span class=fr><span>1,667×10⁻³</span><span>4,636×10⁻⁴</span></span> = 3,60 m/s.",
+ "ε<sub>r</sub> = <span class=fr><span>4,6×10⁻⁵</span><span>0,0243</span></span> = 0,0019.",
+ "Si las válvulas y codos vienen como \"equivalen a X m de tubería\", se suman a L y se usa una única Darcy.",
+ "Entre las dos superficies libres solo quedan la altura y las pérdidas.",
+ "La lectura de f en el Moody cambia un poco la potencia; en el examen se acepta un margen."]},
+"III-2-4":{plan:"Caída de presión en un tramo largo con muchos accesorios. <b>v → f y f<sub>T</sub> → lineal + locales → Δp = γh<sub>μ</sub></b>.",
+s:[
+ "0,57 m³/min → /60 = 9,5×10⁻³ m³/s.",
+ "ε<sub>r</sub> = <span class=fr><span>4,6×10⁻⁵</span><span>0,0635</span></span> = 7,2×10⁻⁴.",
+ "<span class=fr><span>L</span><span>D</span></span> = <span class=fr><span>150</span><span>0,0635</span></span> = 2362.",
+ "Tabla L8: compuerta ½ abierta 160; te con flujo directo 20; codo estándar 30. Se suman todos los <span class=fr><span>L<sub>e</sub></span><span>D</span></span> y se multiplican una sola vez por <span class=fr><span>f<sub>T</sub>·v²</span><span>2g</span></span>.",
+ "Sin cambios de cota ni velocidad, toda la pérdida de energía se traduce en caída de presión."]},
+"III-2-5":{plan:"Circuito de refrigeración: tubo fino, caudal pequeño. <b>v → Re → f → pérdidas → Δp entre A y B → potencia de la bomba</b>.",
+s:[null,
+ "v = <span class=fr><span>2,83×10⁻⁵</span><span>8,189×10⁻⁵</span></span> = 0,346 m/s.",
+ "Turbulento (1,47×10⁴). ε<sub>r</sub> = <span class=fr><span>4,6×10⁻⁵</span><span>0,01021</span></span> = 0,0045.",
+ "<span class=fr><span>L<sub>e</sub></span><span>D</span></span> de la Tabla L8: verificación tipo bola 150, globo abierta 340, codo de devolución 50 (×8).",
+ "B está más alto y hay pérdidas: la presión en B es menor que en A.",
+ "Cuando sabes Δp en vez de h<sub>B</sub>: Ẇ = Δp·V̇ (es lo mismo que γ·h·V̇)."]},
+"III-2-6":{plan:"Tubería de cobre (muy lisa) de un tanque presurizado a un chorro libre. <b>v, Re, f → pérdidas → longitud equivalente → presión del tanque</b>.",
+s:[null,
+ "Cobre: ε = 1,5×10⁻⁶ m → ε<sub>r</sub> casi 0 → curva casi lisa.",
+ "Entrada K = 0,5; compuerta ½ abierta 160; codos de radio largo 20 cada uno.",
+ "Igualo la suma de pérdidas locales a <span class=fr><span>f<sub>T</sub>(<span class=fr><span>L<sub>e</sub></span><span>D</span></span>)v²</span><span>2g</span></span> y despejo L<sub>e</sub>.",
+ "La presión del tanque es lo que paga la subida (5 m), la energía cinética del chorro y las pérdidas."]},
+"III-2-7":{plan:"Bomba con succión y descarga de diámetros distintos: <b>dos tramos con sus propios v, Re, f, f<sub>T</sub></b>. Luego h<sub>B</sub>, potencia y salto de presión en la bomba.",
+s:[null,
+ "v = <span class=fr><span>0,015</span><span>1,291×10⁻²</span></span> = 1,16 m/s.",
+ "v = <span class=fr><span>0,015</span><span>6,381×10⁻³</span></span> = 2,35 m/s.",
+ "Cada pérdida con la <span class=fr><span>v²</span><span>2g</span></span> de su tramo. La descarga se lleva casi todo.",
+ "Depósitos abiertos: h<sub>B</sub> = Δz + h<sub>μ</sub>.",
+ "Entre la entrada y la salida de la bomba no hay pérdidas ni cambio de cota; sí cambia la velocidad (succión más ancha que la descarga)."]},
+"III-2-8":{plan:"Bomba que alimenta un cilindro hidráulico con aceite: <b>flujo laminar</b> (f = <span class=fr><span>64</span><span>Re</span></span>). Se calculan las presiones a la entrada y a la salida de la bomba con la energía en cada tramo.",
+s:[
+ "El pistón avanza 3 cm/s: el caudal es el área del pistón por esa velocidad.",
+ "Tabla F1, 3/8″ cal. 40.",
+ "Re &lt; 2000 → laminar. Para los codos se sigue usando f<sub>T</sub> de la zona de turbulencia completa.",
+ "Entrada con proyección K = 1; dilatación súbita al cilindro K = 0,89.",
+ "Desde la superficie del depósito (p = 0, v = 0) hasta la entrada de la bomba, 1,5 m más alta.",
+ "Desde la salida de la bomba hasta el cilindro (v ≈ 0, 3 m más alto, con la presión del pistón).",
+ "Misma sección a la entrada y a la salida: la potencia es <span class=fr><span>V̇·Δp</span><span>η</span></span>."]}
+});
 </script>
 <script>
 {
@@ -1932,8 +2317,8 @@ renderPlan();
 
 /* problems rendering */
 const L="ABCD";
-function stepsHTML(arr){let k=0;return `<ol class="steps st">${arr.map(x=>Array.isArray(x)?`<li class="paso"><h5>${++k}. ${x[0]}</h5><div class="ln f"><span class="lbl">Fórmula</span><div>${x[1]}</div></div>${x[2]?`<div class="ln d"><span class="lbl">Despejo</span><div>${x[2]}</div></div>`:""}${x[3]&&x[3]!=="—"?`<div class="ln s"><span class="lbl">Sustituyo</span><div>${x[3]}</div></div>`:""}</li>`:`<li class="paso txt">${x}</li>`).join("")}</ol>`}
-function solSteps(id,fallback){return (window.SOL&&SOL[id])?stepsHTML(SOL[id]):`<ol class="steps">${fallback.map(s=>`<li>${s}</li>`).join("")}</ol>`}
+function stepsHTML(arr,id){const E=(window.EXP&&id&&EXP[id])||null;const ex=i=>E&&E.s[i]?`<div class="ex"><span class="lbl">Explicación</span>${E.s[i]}</div>`:"";let k=0;return `${E&&E.plan?`<div class="plan"><span class="lbl">Planteamiento</span>${E.plan}</div>`:""}<ol class="steps st">${arr.map((x,i)=>Array.isArray(x)?`<li class="paso"><h5>${++k}. ${x[0]}</h5><div class="ln f"><span class="lbl">Fórmula</span><div>${x[1]}</div></div>${x[2]?`<div class="ln d"><span class="lbl">Despejo</span><div>${x[2]}</div></div>`:""}${x[3]&&x[3]!=="—"?`<div class="ln s"><span class="lbl">Sustituyo</span><div>${x[3]}</div></div>`:""}${ex(i)}</li>`:`<li class="paso txt">${x}${ex(i)}</li>`).join("")}</ol>`}
+function solSteps(id,fallback){return (window.SOL&&SOL[id])?stepsHTML(SOL[id],id):`<ol class="steps">${fallback.map(s=>`<li>${s}</li>`).join("")}</ol>`}
 function probHTML(p,open,id){return `<details${id?` id="${id}"`:""}${open?" open":""}><summary><span class="tag ${p.tipo==="fluidos"?"f":"c"}">${p.tipo}</span>${p.titulo}</summary><div class="in"><p>${p.enun}</p><details><summary>Ver resolución paso a paso</summary><div class="in">${solSteps(id,p.pasos)}<div class="sol">Resultados: ${p.sol}</div></div></details></div></details>`}
 
 /* exams */
@@ -1960,7 +2345,7 @@ $("#tGo").addEventListener("click",startTest);startTest();
 /* boletines */
 const bols=["II-1","II-2","III-1","III-2"],bname={"II-1":["c","Boletín II-1","Bloque II · Transmisión de calor · Boletín 1 (conducción, paredes, cilindros)"],"II-2":["c","Boletín II-2","Bloque II · Transmisión de calor · Boletín 2 (aletas)"],"III-1":["f","Boletín III-1","Bloque III · Mecánica de fluidos · Boletín 1 (presión, energía, bombas y motores)"],"III-2":["f","Boletín III-2","Bloque III · Mecánica de fluidos · Boletín 2 (tuberías, Moody, pérdidas)"]};
 const figHTML=f=>f.startsWith("svg:")?`<figure class="bfig">${FIGS[f.slice(4)]}<figcaption>Esquema dibujado para entender el enunciado (el PDF no trae figura)</figcaption></figure>`:`<figure class="bfig"><img src="${f}" alt="Figura del problema" loading="lazy"><figcaption>Figura del PDF del profesor</figcaption></figure>`;
-$("#bolList").innerHTML=bols.map(b=>`<div class="card ${bname[b][0]}" id="bol-${b}"><h3>${bname[b][1]} <span class="tag">${bname[b][2]}</span></h3>${BOL.filter(x=>x.b===b).map(x=>`<details id="bol-${b}-${x.n}"><summary>Problema ${x.n} <span class="tag ${bname[b][0]}">(${bname[b][1]}, problema ${x.n} del PDF)</span> ${x.t}${x.prof?' <span class="tag">resuelto también por el profesor en el PDF</span>':' <span class="tag">resolución hecha aquí</span>'}</summary><div class="in"><div class="enun"><b>Enunciado completo</b><p>${x.enun}</p></div>${figHTML(x.fig)}<details><summary>Ver resultados</summary><div class="in"><div class="sol">${x.r}</div>${x.nota?`<p class="warn">${x.nota}</p>`:""}</div></details><details><summary>Ver resolución paso a paso</summary><div class="in">${(window.BSOL&&BSOL[x.b+"-"+x.n])?stepsHTML(BSOL[x.b+"-"+x.n]):`<ol class="steps">${x.sol.map(t=>`<li>${t}</li>`).join("")}</ol>`}${x.nota?`<p class="warn">${x.nota}</p>`:""}</div></details></div></details>`).join("")}</div>`).join("");
+$("#bolList").innerHTML=bols.map(b=>`<div class="card ${bname[b][0]}" id="bol-${b}"><h3>${bname[b][1]} <span class="tag">${bname[b][2]}</span></h3>${BOL.filter(x=>x.b===b).map(x=>`<details id="bol-${b}-${x.n}"><summary>Problema ${x.n} <span class="tag ${bname[b][0]}">(${bname[b][1]}, problema ${x.n} del PDF)</span> ${x.t}${x.prof?' <span class="tag">resuelto también por el profesor en el PDF</span>':' <span class="tag">resolución hecha aquí</span>'}</summary><div class="in"><div class="enun"><b>Enunciado completo</b><p>${x.enun}</p></div>${figHTML(x.fig)}<details><summary>Ver resultados</summary><div class="in"><div class="sol">${x.r}</div>${x.nota?`<p class="warn">${x.nota}</p>`:""}</div></details><details><summary>Ver resolución paso a paso</summary><div class="in">${(window.BSOL&&BSOL[x.b+"-"+x.n])?stepsHTML(BSOL[x.b+"-"+x.n],x.b+"-"+x.n):`<ol class="steps">${x.sol.map(t=>`<li>${t}</li>`).join("")}</ol>`}${x.nota?`<p class="warn">${x.nota}</p>`:""}</div></details></div></details>`).join("")}</div>`).join("");
 
 /* practica */
 $("#prList").innerHTML=PRACT.map((p,i)=>probHTML(p,false,"pr-"+(i+1))).join("");
